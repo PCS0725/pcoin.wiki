@@ -14,15 +14,15 @@ I developed this project with the help of a course on udemy. It is a great start
 
 **# 2. Getting started**
 * Terminology 
-**Node :** It is a computer on the blockchain network. A node can have one or more wallets. Each wallet has a unique public-private key set associated with it.
-**Public Key :** A unique string which is used to identify a wallet uniquely on the network. All the transactions are made to and from this address.
-**Private Key :** A unique key, which is provided to each wallet (generated with the public key). It is used to sign the transaction. Transactions are verified using private keys.
-**Block** : It is a unit in which data is stored in a blockchain. It contains : Timestamp, List of transactions that are mined into it, The proof of work number(PoW),hash of the previous block and other information, which can be different for each use-case of the blockchain.
-**Transactions** : Exchange of some entity(in this case, coins) between different nodes on the network. They have to be stored immutably on the ledger.
-**Mining** : The act of adding a block into the blockchain by verifying the transactions and solving a complex mathematical puzzle to produce the PoW. Anyone who does mining is called a **Miner**. Miners are rewarded a certain amount of coins when they successfully mine a block.
-**Open-Transactions** : This is the list of transactions which have not been mined into a block yet.
-**Proof of Work(PoW)** : Mining requires the miner to generate a number, which when combined with other information of the block , should generate a hash value that matches a pre-given pattern(a certain number of leading zeroes,in case of bitcoin). The computational difficulty of generating PoW is increased time to time in order to keep number of coins in the system within a limit. The PoW increases the time required to mine a block, thus making it difficult for the hackers to manipulate the blocks.
-**Blockchain :**It is the list of connected blocks. Each block is added on the top of previous blocks.
+* **Node :** It is a computer on the blockchain network. A node can have one or more wallets. Each wallet has a unique public-private key set associated with it.
+* **Public Key :** A unique string which is used to identify a wallet uniquely on the network. All the transactions are made to and from this address.
+* **Private Key :** A unique key, which is provided to each wallet (generated with the public key). It is used to sign the transaction. Transactions are verified using private keys.
+* **Block** : It is a unit in which data is stored in a blockchain. It contains : Timestamp, List of transactions that are mined into it, The proof of work number(PoW),hash of the previous block and other information, which can be different for each use-case of the blockchain.
+* **Transactions** : Exchange of some entity(in this case, coins) between different nodes on the network. They have to be stored immutably on the ledger.
+* **Mining** : The act of adding a block into the blockchain by verifying the transactions and solving a complex mathematical puzzle to produce the PoW. Anyone who does mining is called a **Miner**. Miners are rewarded a certain amount of coins when they successfully mine a block.
+* **Open-Transactions** : This is the list of transactions which have not been mined into a block yet.
+* **Proof of Work(PoW)** : Mining requires the miner to generate a number, which when combined with other information of the block , should generate a hash value that matches a pre-given pattern(a certain number of leading zeroes,in case of bitcoin). The computational difficulty of generating PoW is increased time to time in order to keep number of coins in the system within a limit. The PoW increases the time required to mine a block, thus making it difficult for the hackers to manipulate the blocks.
+* **Blockchain :**It is the list of connected blocks. Each block is added on the top of previous blocks.
 
 ## Security mechanisms
 1. Blocks : Each block contains the hash value of previous block. Hash value is generating by using SHA_256 algorithm.
